@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: pooyapally-boys-chat
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
